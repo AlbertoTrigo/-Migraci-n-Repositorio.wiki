@@ -55,16 +55,27 @@ Velero utiliza restic para almacenar los datos de los volúmenes adjuntos. Resti
 ### Programar backups
 Comandos para crear cada uno de los backups
 `velero create schedule "wiki-weekly" --schedule = "@every 168h" --ttl 336h0m0s --default-volumes-to-restic --include-namespaces "wiki"`
+
 `velero create schedule "laboratorio-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "laboratorio"`
+
 `velero create schedule "monitoring-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "monitoring"`
+
 `velero create schedule "velero-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "velero"`
+
 `velero create schedule "vodafone-broadband-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "vodafone-broadband"`
+
 `velero create schedule "netbox-community-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "netbox-community"`
+
 `velero create schedule "curso-devops-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "curso-devops"`
+
 `velero create schedule "fusion-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "fusion"`
+
 `velero create schedule "zabbix-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "zabix"`
+
 `velero create schedule "nfs-provisioner-weekly" --schedule="@every 168h" --ttl 336h0m0s --default-volumes-to-restic=true --include-namespaces "nfs-provisioner"`
+
 `velero create schedule "inventory-tech-weekly" --schedule = "@every 168h" --ttl 336h0m0s --default-volumes-to-restic --include-namespaces "inventory-tech"`
+
 ### Indicamos el nombre del backup.
 1. Con el valor schedule="@every 168h" indicamos cada cuanto tiempo queremos que se realice el backup, en este caso cada 7 días.
 1. Con el valor ttl 336h0m0s indicamos cada cuanto tiempo expirará el backup, en este caso cada 14 días.
