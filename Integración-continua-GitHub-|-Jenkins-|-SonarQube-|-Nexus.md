@@ -53,21 +53,21 @@ Una vez creado nos vamos a su configuración. Buscaremos la sección de script y
 
 ### En este caso tendremos que referenciar:
 * Tools: Referenciamos la versión de "maven" que creamos anteriormente. (LATEST)
-* Stages:
-* GetCode (Lo usamos para la descarga del repositorio de git.
-* Git branch: Es la rama del repositorio de git. (Por defecto master o main)
+  * Stages:
+  * GetCode (Lo usamos para la descarga del repositorio de git.
+  * Git branch: Es la rama del repositorio de git. (Por defecto master o main)
 * CredentialsId: La deploykey SSH privada generada anteriormente en jenkins.
-* Url : La dirección del repositorio.
-* SonarQube analysis:
-* Dir: Es la ruta del repositorio de maven donde se encuentra el "pom.xml".
-* ConfigFileProvider (Configuración del archivo settings.xml)
-* fileId: ID que nos proporciona jenkins al crear el archivo "settings.xml".
-* variable: Creamos una variable del fichero "settings.xml" para referenciarlo.
-* WithSonarQubeEnv : Token del proyecto generado de Sonarqube.
+  * Url : La dirección del repositorio.
+  * SonarQube analysis:
+  * Dir: Es la ruta del repositorio de maven donde se encuentra el "pom.xml".
+  * ConfigFileProvider (Configuración del archivo settings.xml)
+  * fileId: ID que nos proporciona jenkins al crear el archivo "settings.xml".
+  * variable: Creamos una variable del fichero "settings.xml" para referenciarlo.
+  * WithSonarQubeEnv : Token del proyecto generado de Sonarqube.
 * sh : Comando a realizar.
-* -X: Se utiliza para sacar mas información por consola.
-* -s: Se utiliza para llamar al setting + $NOMBRE_VARIABLE_SETTINGS
-* sonar:sonar ...: Copiamos el código generado por SonarQube.
+  * -X: Se utiliza para sacar mas información por consola.
+  * -s: Se utiliza para llamar al setting + $NOMBRE_VARIABLE_SETTINGS
+  * sonar:sonar ...: Copiamos el código generado por SonarQube.
 
 Una vez finalizemos podremos lanzar el pipeline desde jenkins.
 
